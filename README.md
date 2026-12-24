@@ -14,7 +14,7 @@ graph  ->  graphfx features  ->  XGBoost (or GNN) edge scores  ->  arborescence 
 ```
 
 The repository contains the code, graphs with ground-truth hierarchies from three families (111
-Wikipedia category graphs, 182 microbiome co-occurrence networks and 273 Forsage referral graphs),
+Wikipedia category graphs, 182 microbiome co-occurrence networks and 263 Forsage referral graphs),
 and the scripts to build the environments and run everything with one command. The main results of
 the paper use 20 graphs per family, 10 for training and 10 for testing.
 

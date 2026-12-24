@@ -14,7 +14,7 @@ data/<family>/<graph_id>/T.edgelist     its ground-truth tree (parent -> child e
 |---|---|---|---|---|---|
 | `wiki` | 111 | directed article link graph induced by a category (graph ID = category name) | 1,987 - 10,135 | 18,453 - 105,827 | the category tree, built by breadth-first search from the root category down to sub-categories and articles |
 | `microbiome_with_added_edges` | 182 | undirected microbial co-occurrence network of 65 people from one study | 206 - 455 | 1,617 - 3,597 | the taxonomy of the species, from the root Bacteria |
-| `forsage` | 273 (20 + 253 in `forsage_extra`) | directed graph of the events between wallets, other than registrations | 314 - 1,975 | 795 - 5,588 | the referral tree stored by the contract |
+| `forsage` | 263 (20, and 243 more in `forsage_extra`) | directed graph of the events between wallets, other than registrations | 314 - 1,975 | 795 - 5,588 | the referral tree stored by the contract |
 
 Vertex IDs are integers. The original Wikipedia titles are not included. The taxonomy label of every
 microbiome vertex is in `microbiome_with_added_edges/taxonomy_maps/`.
@@ -64,12 +64,14 @@ Referral trees of the Forsage pyramid scheme (Ethereum smart contract).
 - `data/forsage/F00..F19`: the 20 graphs of the paper. `manifests/forsage_train.json` = F00-F09,
   `manifests/forsage_test.json` = F10-F19. `data/forsage/build_info.json` lists the root wallet,
   |V|, |E| and split of each graph.
-- `data/forsage_extra/A000..A252`: 253 more graphs built the same way, with roots disjoint from the
+- `data/forsage_extra/A000..A252`: all 253 graphs other than the test graphs, built the same way, with roots disjoint from the
   test roots. `manifests/forsage_extra_train.json` lists them (collection `forsage`) for use as a
   large training set.
 - G is the observed graph, T the referral tree (parent -> child). Both directed.
 - The eigenvector centrality of `A118` does not converge, so its features cannot be computed. Remove it
   from `forsage_extra_train.json` before training on the extra graphs (252 remain).
+- `forsage_extra` also contains the 10 training graphs, with other vertex labels: F00-F09 are A188, A206,
+  A020, A125, A251, A239, A198, A147, A235 and A174. Do not pool the two directories without removing them.
 - `configs/xgb_forsage.json`: XGBoost hyperparameters (Optuna best, seed 42), used by default.
 - `scripts/forsage_build/`: download (Etherscan / Blockscout logs) and build scripts. The download
   scripts read the API key from the `ETHERSCAN_API_KEY` environment variable.
