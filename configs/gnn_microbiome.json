@@ -1,8 +1,8 @@
 {
     "hidden_dim": 128,
-    "num_layers": 3,
-    "dropout_rate": 0.20227198501362068,
-    "edge_dropout_rate": 0.2395303580915006,
-    "learning_rate": 0.000551841790747803,
-    "weight_decay": 0.00014040824272268756
+    "num_layers": 2,
+    "dropout_rate": 0.3465447373174767,
+    "edge_dropout_rate": 0.38242799368681435,
+    "learning_rate": 0.0021576967455896826,
+    "weight_decay": 0.00025081156860452336
 }

@@ -41,8 +41,8 @@ On the GPU, `louvain` and `leiden` use the cuGraph implementations; on the CPU, 
 They are different algorithms and give different partitions on larger graphs (on the wiki graphs
 nearly every community-size value differs). Everything else agrees to about 1e-7.
 Train and apply a model with features from the same backend. On the bundled datasets the
-effect on the final metrics is small (mean directed recall changes by about 0.002 on wiki
-and 0.01 on microbiome) but not zero.
+effect on the final metrics is small (mean directed recall changes by about 0.002 on wiki)
+but not zero.
 
 ## Opt-in features
 

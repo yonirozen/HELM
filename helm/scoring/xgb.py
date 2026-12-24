@@ -192,7 +192,7 @@ def parse_args():
         action="store_true",
         default=False,
         help=(
-            "For undirected graphs (microbiome, memetracker): double every edge (u,v) into (u,v) "
+            "For undirected graphs (microbiome): double every edge (u,v) into (u,v) "
             "and (v,u) with signed difference features, label only the correctly oriented edge "
             "of T as positive, and write one score per orientation, so that the arborescence "
             "stage can recover edge directions. Use the same flag at the arborescence stage. "
@@ -1046,7 +1046,7 @@ def sample_pooled_edges(pooled_df, graphs, feature_cols, fraction_pos=0.1, min_p
     """Sample positive/negative edges from pooled features.
 
     Edges are compared as frozensets {u, v} when either G or T is undirected (an undirected G
-    paired with a directed T, as in microbiome and memetracker, must not depend on the
+    paired with a directed T, as in microbiome, must not depend on the
     orientation the features happened to use), and as (u, v) tuples when both are directed.
 
     Returns:
@@ -1508,7 +1508,7 @@ def evaluate_manifest(manifest_path, collection, model_dir, label=None):
     feature_cols from the trained model's own meta.json (same mechanism
     score_graph uses), so this works correctly regardless of whether the
     underlying graphs are directed (wiki) or were bidirected at train time
-    (microbiome/memetracker with --directed-mode).
+    (microbiome with --directed-mode).
 
     Saves outer_test_metrics{_label}.json and roc_outer_test{_label}.png
     under model_dir. Returns the metrics dict.

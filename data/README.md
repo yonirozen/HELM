@@ -1,22 +1,23 @@
 # Data
 
-Sixty graphs in three families, 20 each: Wikipedia category graphs, microbiome co-occurrence
-networks and MemeTracker cascades. Every graph comes with its ground-truth hierarchy.
-`manifests/<family>_train.json` and `manifests/<family>_test.json` hold the split into 10 + 10.
+Three families: Wikipedia category graphs, microbiome co-occurrence networks and Forsage referral
+graphs. Every graph comes with its ground-truth hierarchy. The main results of the paper use 20
+graphs per family; `manifests/<family>_train.json` and `manifests/<family>_test.json` hold their
+split into 10 + 10. The sizes in the table are those of these 20 graphs.
 
 ```
 data/<family>/<graph_id>/G.edgelist     the graph
 data/<family>/<graph_id>/T.edgelist     its ground-truth tree (parent -> child edges, directed)
 ```
 
-| Family | Graphs | G | Vertices | Edges | T |
+| Family | Graphs (all) | G | Vertices | Edges | T |
 |---|---|---|---|---|---|
-| `wiki` | 20 | directed article link graph induced by a category (graph ID = category name) | 1,987 - 10,135 | 18,453 - 105,827 | the category tree, built by breadth-first search from the root category down to sub-categories and articles |
-| `microbiome` | 20 | undirected microbial co-occurrence network of one study | 110 | 853 - 854 | taxonomy-informed hierarchy of the species |
-| `memetracker` | 20 | undirected hyperlink graph between news and blog sites within one meme cascade | 681 - 2,763 | 19,798 - 89,010 | the propagation tree of the meme on that cascade, one stochastic realisation of the spreading process |
+| `wiki` | 111 | directed article link graph induced by a category (graph ID = category name) | 1,987 - 10,135 | 18,453 - 105,827 | the category tree, built by breadth-first search from the root category down to sub-categories and articles |
+| `microbiome_with_added_edges` | 182 | undirected microbial co-occurrence network of 65 people from one study | 206 - 455 | 1,617 - 3,597 | the taxonomy of the species, from the root Bacteria |
+| `forsage` | 273 (20 + 253 in `forsage_extra`) | directed graph of the events between wallets, other than registrations | 314 - 1,975 | 795 - 5,588 | the referral tree stored by the contract |
 
-Vertex IDs are integers. The original Wikipedia titles and the original taxonomy labels are not
-included.
+Vertex IDs are integers. The original Wikipedia titles are not included. The taxonomy label of every
+microbiome vertex is in `microbiome_with_added_edges/taxonomy_maps/`.
 
 ## File format
 
@@ -38,7 +39,23 @@ An edge list: one `source target` pair per line.
 
 `python -m helm.cli convert` builds these files from plain `source,target` CSVs.
 
-## Additional data
+## The families in more detail
+
+### Microbiome (`microbiome_with_added_edges`, `microbiome_public`)
+
+Both directories hold the same 182 graphs, `M000..M181`, with the same vertices, trees and splits. They
+are built from curatedMetagenomicData 3.14 (MetaPhlAn 3 profiles, 48 studies), 65 people per graph with
+one stool sample each. `microbiome_public/README.md` describes the construction and the manifests.
+
+- `microbiome_public`: the co-occurrence graphs as built. On average 62% of the tree edges are in G.
+- `microbiome_with_added_edges`: the same graphs, with every tree edge that was missing from G added to
+  it. These are the graphs of the main results, and what `--dataset microbiome` runs.
+  `oracle_added_edges.csv` lists how many edges were added to each graph;
+  `graphs_summary_original.csv` describes the graphs before the addition.
+
+`configs/xgb_microbiome.json` is the tuned configuration of `microbiome_with_added_edges`, and the
+default for the collection `microbiome`. For `microbiome_public` pass
+`--hyperparams configs/xgb_microbiome_public.json`.
 
 ### Forsage (`forsage`, `forsage_extra`)
 
@@ -51,16 +68,14 @@ Referral trees of the Forsage pyramid scheme (Ethereum smart contract).
   test roots. `manifests/forsage_extra_train.json` lists them (collection `forsage`) for use as a
   large training set.
 - G is the observed graph, T the referral tree (parent -> child). Both directed.
-- `configs/xgb_forsage.json`: XGBoost hyperparameters (Optuna best, seed 42). Pass it with
-  `--hyperparams`.
+- The eigenvector centrality of `A118` does not converge, so its features cannot be computed. Remove it
+  from `forsage_extra_train.json` before training on the extra graphs (252 remain).
+- `configs/xgb_forsage.json`: XGBoost hyperparameters (Optuna best, seed 42), used by default.
 - `scripts/forsage_build/`: download (Etherscan / Blockscout logs) and build scripts. The download
   scripts read the API key from the `ETHERSCAN_API_KEY` environment variable.
 
 ```
-scripts/run_helm.sh --train manifests/forsage_train.json --apply manifests/forsage_test.json \
-    --output-dir runs/forsage --hyperparams configs/xgb_forsage.json --seed 42
-scripts/run_helm.sh --train manifests/forsage_extra_train.json --apply manifests/forsage_test.json \
-    --output-dir runs/forsage_extra --hyperparams configs/xgb_forsage.json --seed 42
+scripts/run_helm.sh --dataset forsage --output-dir runs/forsage
 ```
 
 ### More Wikipedia graphs (in `wiki`)
@@ -77,11 +92,7 @@ The data keeps the terms of its sources, which differ from the GPL that covers t
 
 - **Wikipedia**: link and category structure from Wikipedia, whose text is under CC BY-SA 4.0. The
   bundled files contain no article text. Please credit Wikipedia if you redistribute them.
-- **MemeTracker**: derived from the MemeTracker data of J. Leskovec, L. Backstrom and
-  J. Kleinberg, "Meme-tracking and the Dynamics of the News Cycle", ACM SIGKDD 2009
-  (<https://snap.stanford.edu/data/memetracker9.html>). Please cite that paper.
 - **Forsage**: public Ethereum event logs of the Forsage contract (via Etherscan / Blockscout).
-- **Microbiome**: co-occurrence networks of the studies analysed in O. Shtossel, A. Goldberg,
-  S. Turjeman, E. Shtossel, S. Finkelstein, N. Shnerb, O. Koren and Y. Louzoun, "Shifting from
-  Abundance and Centrality-Fluctuating Microbes are Key Drivers of Long Lasting Microbiome
-  Manipulation" (2025).
+- **Microbiome**: derived from curatedMetagenomicData 3.14, E. Pasolli et al., "Accessible, curated
+  metagenomic data through ExperimentHub", Nature Methods 14, 1023-1024 (2017). Please cite that paper.
+  The study behind each graph is in the `study` column of `microbiome_public/graphs_summary.csv`.

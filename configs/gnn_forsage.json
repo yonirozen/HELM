@@ -1,0 +1,8 @@
+{
+    "hidden_dim": 128,
+    "num_layers": 3,
+    "dropout_rate": 0.36089628166161625,
+    "edge_dropout_rate": 0.5531025820285224,
+    "learning_rate": 0.003189706690538228,
+    "weight_decay": 0.000309184958367398
+}

@@ -1,0 +1,974 @@
+[
+  {
+    "graph_id": "M000",
+    "collection": "microbiome",
+    "G_path": "data/microbiome_public/M000/G.edgelist",
+    "T_path": "data/microbiome_public/M000/T.edgelist"
+  },
+  {
+    "graph_id": "M001",
+    "collection": "microbiome",
+    "G_path": "data/microbiome_public/M001/G.edgelist",
+    "T_path": "data/microbiome_public/M001/T.edgelist"
+  },
+  {
+    "graph_id": "M002",
+    "collection": "microbiome",
+    "G_path": "data/microbiome_public/M002/G.edgelist",
+    "T_path": "data/microbiome_public/M002/T.edgelist"
+  },
+  {
+    "graph_id": "M003",
+    "collection": "microbiome",
+    "G_path": "data/microbiome_public/M003/G.edgelist",
+    "T_path": "data/microbiome_public/M003/T.edgelist"
+  },
+  {
+    "graph_id": "M004",
+    "collection": "microbiome",
+    "G_path": "data/microbiome_public/M004/G.edgelist",
+    "T_path": "data/microbiome_public/M004/T.edgelist"
+  },
+  {
+    "graph_id": "M005",
+    "collection": "microbiome",
+    "G_path": "data/microbiome_public/M005/G.edgelist",
+    "T_path": "data/microbiome_public/M005/T.edgelist"
+  },
+  {
+    "graph_id": "M006",
+    "collection": "microbiome",
+    "G_path": "data/microbiome_public/M006/G.edgelist",
+    "T_path": "data/microbiome_public/M006/T.edgelist"
+  },
+  {
+    "graph_id": "M007",
+    "collection": "microbiome",
+    "G_path": "data/microbiome_public/M007/G.edgelist",
+    "T_path": "data/microbiome_public/M007/T.edgelist"
+  },
+  {
+    "graph_id": "M009",
+    "collection": "microbiome",
+    "G_path": "data/microbiome_public/M009/G.edgelist",
+    "T_path": "data/microbiome_public/M009/T.edgelist"
+  },
+  {
+    "graph_id": "M010",
+    "collection": "microbiome",
+    "G_path": "data/microbiome_public/M010/G.edgelist",
+    "T_path": "data/microbiome_public/M010/T.edgelist"
+  },
+  {
+    "graph_id": "M011",
+    "collection": "microbiome",
+    "G_path": "data/microbiome_public/M011/G.edgelist",
+    "T_path": "data/microbiome_public/M011/T.edgelist"
+  },
+  {
+    "graph_id": "M012",
+    "collection": "microbiome",
+    "G_path": "data/microbiome_public/M012/G.edgelist",
+    "T_path": "data/microbiome_public/M012/T.edgelist"
+  },
+  {
+    "graph_id": "M013",
+    "collection": "microbiome",
+    "G_path": "data/microbiome_public/M013/G.edgelist",
+    "T_path": "data/microbiome_public/M013/T.edgelist"
+  },
+  {
+    "graph_id": "M014",
+    "collection": "microbiome",
+    "G_path": "data/microbiome_public/M014/G.edgelist",
+    "T_path": "data/microbiome_public/M014/T.edgelist"
+  },
+  {
+    "graph_id": "M015",
+    "collection": "microbiome",
+    "G_path": "data/microbiome_public/M015/G.edgelist",
+    "T_path": "data/microbiome_public/M015/T.edgelist"
+  },
+  {
+    "graph_id": "M016",
+    "collection": "microbiome",
+    "G_path": "data/microbiome_public/M016/G.edgelist",
+    "T_path": "data/microbiome_public/M016/T.edgelist"
+  },
+  {
+    "graph_id": "M018",
+    "collection": "microbiome",
+    "G_path": "data/microbiome_public/M018/G.edgelist",
+    "T_path": "data/microbiome_public/M018/T.edgelist"
+  },
+  {
+    "graph_id": "M019",
+    "collection": "microbiome",
+    "G_path": "data/microbiome_public/M019/G.edgelist",
+    "T_path": "data/microbiome_public/M019/T.edgelist"
+  },
+  {
+    "graph_id": "M020",
+    "collection": "microbiome",
+    "G_path": "data/microbiome_public/M020/G.edgelist",
+    "T_path": "data/microbiome_public/M020/T.edgelist"
+  },
+  {
+    "graph_id": "M021",
+    "collection": "microbiome",
+    "G_path": "data/microbiome_public/M021/G.edgelist",
+    "T_path": "data/microbiome_public/M021/T.edgelist"
+  },
+  {
+    "graph_id": "M022",
+    "collection": "microbiome",
+    "G_path": "data/microbiome_public/M022/G.edgelist",
+    "T_path": "data/microbiome_public/M022/T.edgelist"
+  },
+  {
+    "graph_id": "M023",
+    "collection": "microbiome",
+    "G_path": "data/microbiome_public/M023/G.edgelist",
+    "T_path": "data/microbiome_public/M023/T.edgelist"
+  },
+  {
+    "graph_id": "M024",
+    "collection": "microbiome",
+    "G_path": "data/microbiome_public/M024/G.edgelist",
+    "T_path": "data/microbiome_public/M024/T.edgelist"
+  },
+  {
+    "graph_id": "M026",
+    "collection": "microbiome",
+    "G_path": "data/microbiome_public/M026/G.edgelist",
+    "T_path": "data/microbiome_public/M026/T.edgelist"
+  },
+  {
+    "graph_id": "M027",
+    "collection": "microbiome",
+    "G_path": "data/microbiome_public/M027/G.edgelist",
+    "T_path": "data/microbiome_public/M027/T.edgelist"
+  },
+  {
+    "graph_id": "M028",
+    "collection": "microbiome",
+    "G_path": "data/microbiome_public/M028/G.edgelist",
+    "T_path": "data/microbiome_public/M028/T.edgelist"
+  },
+  {
+    "graph_id": "M029",
+    "collection": "microbiome",
+    "G_path": "data/microbiome_public/M029/G.edgelist",
+    "T_path": "data/microbiome_public/M029/T.edgelist"
+  },
+  {
+    "graph_id": "M031",
+    "collection": "microbiome",
+    "G_path": "data/microbiome_public/M031/G.edgelist",
+    "T_path": "data/microbiome_public/M031/T.edgelist"
+  },
+  {
+    "graph_id": "M032",
+    "collection": "microbiome",
+    "G_path": "data/microbiome_public/M032/G.edgelist",
+    "T_path": "data/microbiome_public/M032/T.edgelist"
+  },
+  {
+    "graph_id": "M033",
+    "collection": "microbiome",
+    "G_path": "data/microbiome_public/M033/G.edgelist",
+    "T_path": "data/microbiome_public/M033/T.edgelist"
+  },
+  {
+    "graph_id": "M034",
+    "collection": "microbiome",
+    "G_path": "data/microbiome_public/M034/G.edgelist",
+    "T_path": "data/microbiome_public/M034/T.edgelist"
+  },
+  {
+    "graph_id": "M035",
+    "collection": "microbiome",
+    "G_path": "data/microbiome_public/M035/G.edgelist",
+    "T_path": "data/microbiome_public/M035/T.edgelist"
+  },
+  {
+    "graph_id": "M037",
+    "collection": "microbiome",
+    "G_path": "data/microbiome_public/M037/G.edgelist",
+    "T_path": "data/microbiome_public/M037/T.edgelist"
+  },
+  {
+    "graph_id": "M039",
+    "collection": "microbiome",
+    "G_path": "data/microbiome_public/M039/G.edgelist",
+    "T_path": "data/microbiome_public/M039/T.edgelist"
+  },
+  {
+    "graph_id": "M041",
+    "collection": "microbiome",
+    "G_path": "data/microbiome_public/M041/G.edgelist",
+    "T_path": "data/microbiome_public/M041/T.edgelist"
+  },
+  {
+    "graph_id": "M042",
+    "collection": "microbiome",
+    "G_path": "data/microbiome_public/M042/G.edgelist",
+    "T_path": "data/microbiome_public/M042/T.edgelist"
+  },
+  {
+    "graph_id": "M043",
+    "collection": "microbiome",
+    "G_path": "data/microbiome_public/M043/G.edgelist",
+    "T_path": "data/microbiome_public/M043/T.edgelist"
+  },
+  {
+    "graph_id": "M044",
+    "collection": "microbiome",
+    "G_path": "data/microbiome_public/M044/G.edgelist",
+    "T_path": "data/microbiome_public/M044/T.edgelist"
+  },
+  {
+    "graph_id": "M045",
+    "collection": "microbiome",
+    "G_path": "data/microbiome_public/M045/G.edgelist",
+    "T_path": "data/microbiome_public/M045/T.edgelist"
+  },
+  {
+    "graph_id": "M046",
+    "collection": "microbiome",
+    "G_path": "data/microbiome_public/M046/G.edgelist",
+    "T_path": "data/microbiome_public/M046/T.edgelist"
+  },
+  {
+    "graph_id": "M047",
+    "collection": "microbiome",
+    "G_path": "data/microbiome_public/M047/G.edgelist",
+    "T_path": "data/microbiome_public/M047/T.edgelist"
+  },
+  {
+    "graph_id": "M048",
+    "collection": "microbiome",
+    "G_path": "data/microbiome_public/M048/G.edgelist",
+    "T_path": "data/microbiome_public/M048/T.edgelist"
+  },
+  {
+    "graph_id": "M049",
+    "collection": "microbiome",
+    "G_path": "data/microbiome_public/M049/G.edgelist",
+    "T_path": "data/microbiome_public/M049/T.edgelist"
+  },
+  {
+    "graph_id": "M051",
+    "collection": "microbiome",
+    "G_path": "data/microbiome_public/M051/G.edgelist",
+    "T_path": "data/microbiome_public/M051/T.edgelist"
+  },
+  {
+    "graph_id": "M052",
+    "collection": "microbiome",
+    "G_path": "data/microbiome_public/M052/G.edgelist",
+    "T_path": "data/microbiome_public/M052/T.edgelist"
+  },
+  {
+    "graph_id": "M053",
+    "collection": "microbiome",
+    "G_path": "data/microbiome_public/M053/G.edgelist",
+    "T_path": "data/microbiome_public/M053/T.edgelist"
+  },
+  {
+    "graph_id": "M054",
+    "collection": "microbiome",
+    "G_path": "data/microbiome_public/M054/G.edgelist",
+    "T_path": "data/microbiome_public/M054/T.edgelist"
+  },
+  {
+    "graph_id": "M055",
+    "collection": "microbiome",
+    "G_path": "data/microbiome_public/M055/G.edgelist",
+    "T_path": "data/microbiome_public/M055/T.edgelist"
+  },
+  {
+    "graph_id": "M056",
+    "collection": "microbiome",
+    "G_path": "data/microbiome_public/M056/G.edgelist",
+    "T_path": "data/microbiome_public/M056/T.edgelist"
+  },
+  {
+    "graph_id": "M057",
+    "collection": "microbiome",
+    "G_path": "data/microbiome_public/M057/G.edgelist",
+    "T_path": "data/microbiome_public/M057/T.edgelist"
+  },
+  {
+    "graph_id": "M058",
+    "collection": "microbiome",
+    "G_path": "data/microbiome_public/M058/G.edgelist",
+    "T_path": "data/microbiome_public/M058/T.edgelist"
+  },
+  {
+    "graph_id": "M059",
+    "collection": "microbiome",
+    "G_path": "data/microbiome_public/M059/G.edgelist",
+    "T_path": "data/microbiome_public/M059/T.edgelist"
+  },
+  {
+    "graph_id": "M060",
+    "collection": "microbiome",
+    "G_path": "data/microbiome_public/M060/G.edgelist",
+    "T_path": "data/microbiome_public/M060/T.edgelist"
+  },
+  {
+    "graph_id": "M061",
+    "collection": "microbiome",
+    "G_path": "data/microbiome_public/M061/G.edgelist",
+    "T_path": "data/microbiome_public/M061/T.edgelist"
+  },
+  {
+    "graph_id": "M062",
+    "collection": "microbiome",
+    "G_path": "data/microbiome_public/M062/G.edgelist",
+    "T_path": "data/microbiome_public/M062/T.edgelist"
+  },
+  {
+    "graph_id": "M063",
+    "collection": "microbiome",
+    "G_path": "data/microbiome_public/M063/G.edgelist",
+    "T_path": "data/microbiome_public/M063/T.edgelist"
+  },
+  {
+    "graph_id": "M064",
+    "collection": "microbiome",
+    "G_path": "data/microbiome_public/M064/G.edgelist",
+    "T_path": "data/microbiome_public/M064/T.edgelist"
+  },
+  {
+    "graph_id": "M065",
+    "collection": "microbiome",
+    "G_path": "data/microbiome_public/M065/G.edgelist",
+    "T_path": "data/microbiome_public/M065/T.edgelist"
+  },
+  {
+    "graph_id": "M066",
+    "collection": "microbiome",
+    "G_path": "data/microbiome_public/M066/G.edgelist",
+    "T_path": "data/microbiome_public/M066/T.edgelist"
+  },
+  {
+    "graph_id": "M067",
+    "collection": "microbiome",
+    "G_path": "data/microbiome_public/M067/G.edgelist",
+    "T_path": "data/microbiome_public/M067/T.edgelist"
+  },
+  {
+    "graph_id": "M068",
+    "collection": "microbiome",
+    "G_path": "data/microbiome_public/M068/G.edgelist",
+    "T_path": "data/microbiome_public/M068/T.edgelist"
+  },
+  {
+    "graph_id": "M070",
+    "collection": "microbiome",
+    "G_path": "data/microbiome_public/M070/G.edgelist",
+    "T_path": "data/microbiome_public/M070/T.edgelist"
+  },
+  {
+    "graph_id": "M072",
+    "collection": "microbiome",
+    "G_path": "data/microbiome_public/M072/G.edgelist",
+    "T_path": "data/microbiome_public/M072/T.edgelist"
+  },
+  {
+    "graph_id": "M073",
+    "collection": "microbiome",
+    "G_path": "data/microbiome_public/M073/G.edgelist",
+    "T_path": "data/microbiome_public/M073/T.edgelist"
+  },
+  {
+    "graph_id": "M074",
+    "collection": "microbiome",
+    "G_path": "data/microbiome_public/M074/G.edgelist",
+    "T_path": "data/microbiome_public/M074/T.edgelist"
+  },
+  {
+    "graph_id": "M075",
+    "collection": "microbiome",
+    "G_path": "data/microbiome_public/M075/G.edgelist",
+    "T_path": "data/microbiome_public/M075/T.edgelist"
+  },
+  {
+    "graph_id": "M076",
+    "collection": "microbiome",
+    "G_path": "data/microbiome_public/M076/G.edgelist",
+    "T_path": "data/microbiome_public/M076/T.edgelist"
+  },
+  {
+    "graph_id": "M077",
+    "collection": "microbiome",
+    "G_path": "data/microbiome_public/M077/G.edgelist",
+    "T_path": "data/microbiome_public/M077/T.edgelist"
+  },
+  {
+    "graph_id": "M078",
+    "collection": "microbiome",
+    "G_path": "data/microbiome_public/M078/G.edgelist",
+    "T_path": "data/microbiome_public/M078/T.edgelist"
+  },
+  {
+    "graph_id": "M079",
+    "collection": "microbiome",
+    "G_path": "data/microbiome_public/M079/G.edgelist",
+    "T_path": "data/microbiome_public/M079/T.edgelist"
+  },
+  {
+    "graph_id": "M080",
+    "collection": "microbiome",
+    "G_path": "data/microbiome_public/M080/G.edgelist",
+    "T_path": "data/microbiome_public/M080/T.edgelist"
+  },
+  {
+    "graph_id": "M081",
+    "collection": "microbiome",
+    "G_path": "data/microbiome_public/M081/G.edgelist",
+    "T_path": "data/microbiome_public/M081/T.edgelist"
+  },
+  {
+    "graph_id": "M082",
+    "collection": "microbiome",
+    "G_path": "data/microbiome_public/M082/G.edgelist",
+    "T_path": "data/microbiome_public/M082/T.edgelist"
+  },
+  {
+    "graph_id": "M083",
+    "collection": "microbiome",
+    "G_path": "data/microbiome_public/M083/G.edgelist",
+    "T_path": "data/microbiome_public/M083/T.edgelist"
+  },
+  {
+    "graph_id": "M084",
+    "collection": "microbiome",
+    "G_path": "data/microbiome_public/M084/G.edgelist",
+    "T_path": "data/microbiome_public/M084/T.edgelist"
+  },
+  {
+    "graph_id": "M085",
+    "collection": "microbiome",
+    "G_path": "data/microbiome_public/M085/G.edgelist",
+    "T_path": "data/microbiome_public/M085/T.edgelist"
+  },
+  {
+    "graph_id": "M086",
+    "collection": "microbiome",
+    "G_path": "data/microbiome_public/M086/G.edgelist",
+    "T_path": "data/microbiome_public/M086/T.edgelist"
+  },
+  {
+    "graph_id": "M087",
+    "collection": "microbiome",
+    "G_path": "data/microbiome_public/M087/G.edgelist",
+    "T_path": "data/microbiome_public/M087/T.edgelist"
+  },
+  {
+    "graph_id": "M088",
+    "collection": "microbiome",
+    "G_path": "data/microbiome_public/M088/G.edgelist",
+    "T_path": "data/microbiome_public/M088/T.edgelist"
+  },
+  {
+    "graph_id": "M089",
+    "collection": "microbiome",
+    "G_path": "data/microbiome_public/M089/G.edgelist",
+    "T_path": "data/microbiome_public/M089/T.edgelist"
+  },
+  {
+    "graph_id": "M090",
+    "collection": "microbiome",
+    "G_path": "data/microbiome_public/M090/G.edgelist",
+    "T_path": "data/microbiome_public/M090/T.edgelist"
+  },
+  {
+    "graph_id": "M091",
+    "collection": "microbiome",
+    "G_path": "data/microbiome_public/M091/G.edgelist",
+    "T_path": "data/microbiome_public/M091/T.edgelist"
+  },
+  {
+    "graph_id": "M092",
+    "collection": "microbiome",
+    "G_path": "data/microbiome_public/M092/G.edgelist",
+    "T_path": "data/microbiome_public/M092/T.edgelist"
+  },
+  {
+    "graph_id": "M093",
+    "collection": "microbiome",
+    "G_path": "data/microbiome_public/M093/G.edgelist",
+    "T_path": "data/microbiome_public/M093/T.edgelist"
+  },
+  {
+    "graph_id": "M094",
+    "collection": "microbiome",
+    "G_path": "data/microbiome_public/M094/G.edgelist",
+    "T_path": "data/microbiome_public/M094/T.edgelist"
+  },
+  {
+    "graph_id": "M095",
+    "collection": "microbiome",
+    "G_path": "data/microbiome_public/M095/G.edgelist",
+    "T_path": "data/microbiome_public/M095/T.edgelist"
+  },
+  {
+    "graph_id": "M096",
+    "collection": "microbiome",
+    "G_path": "data/microbiome_public/M096/G.edgelist",
+    "T_path": "data/microbiome_public/M096/T.edgelist"
+  },
+  {
+    "graph_id": "M097",
+    "collection": "microbiome",
+    "G_path": "data/microbiome_public/M097/G.edgelist",
+    "T_path": "data/microbiome_public/M097/T.edgelist"
+  },
+  {
+    "graph_id": "M098",
+    "collection": "microbiome",
+    "G_path": "data/microbiome_public/M098/G.edgelist",
+    "T_path": "data/microbiome_public/M098/T.edgelist"
+  },
+  {
+    "graph_id": "M099",
+    "collection": "microbiome",
+    "G_path": "data/microbiome_public/M099/G.edgelist",
+    "T_path": "data/microbiome_public/M099/T.edgelist"
+  },
+  {
+    "graph_id": "M100",
+    "collection": "microbiome",
+    "G_path": "data/microbiome_public/M100/G.edgelist",
+    "T_path": "data/microbiome_public/M100/T.edgelist"
+  },
+  {
+    "graph_id": "M101",
+    "collection": "microbiome",
+    "G_path": "data/microbiome_public/M101/G.edgelist",
+    "T_path": "data/microbiome_public/M101/T.edgelist"
+  },
+  {
+    "graph_id": "M103",
+    "collection": "microbiome",
+    "G_path": "data/microbiome_public/M103/G.edgelist",
+    "T_path": "data/microbiome_public/M103/T.edgelist"
+  },
+  {
+    "graph_id": "M104",
+    "collection": "microbiome",
+    "G_path": "data/microbiome_public/M104/G.edgelist",
+    "T_path": "data/microbiome_public/M104/T.edgelist"
+  },
+  {
+    "graph_id": "M105",
+    "collection": "microbiome",
+    "G_path": "data/microbiome_public/M105/G.edgelist",
+    "T_path": "data/microbiome_public/M105/T.edgelist"
+  },
+  {
+    "graph_id": "M106",
+    "collection": "microbiome",
+    "G_path": "data/microbiome_public/M106/G.edgelist",
+    "T_path": "data/microbiome_public/M106/T.edgelist"
+  },
+  {
+    "graph_id": "M107",
+    "collection": "microbiome",
+    "G_path": "data/microbiome_public/M107/G.edgelist",
+    "T_path": "data/microbiome_public/M107/T.edgelist"
+  },
+  {
+    "graph_id": "M108",
+    "collection": "microbiome",
+    "G_path": "data/microbiome_public/M108/G.edgelist",
+    "T_path": "data/microbiome_public/M108/T.edgelist"
+  },
+  {
+    "graph_id": "M109",
+    "collection": "microbiome",
+    "G_path": "data/microbiome_public/M109/G.edgelist",
+    "T_path": "data/microbiome_public/M109/T.edgelist"
+  },
+  {
+    "graph_id": "M110",
+    "collection": "microbiome",
+    "G_path": "data/microbiome_public/M110/G.edgelist",
+    "T_path": "data/microbiome_public/M110/T.edgelist"
+  },
+  {
+    "graph_id": "M111",
+    "collection": "microbiome",
+    "G_path": "data/microbiome_public/M111/G.edgelist",
+    "T_path": "data/microbiome_public/M111/T.edgelist"
+  },
+  {
+    "graph_id": "M112",
+    "collection": "microbiome",
+    "G_path": "data/microbiome_public/M112/G.edgelist",
+    "T_path": "data/microbiome_public/M112/T.edgelist"
+  },
+  {
+    "graph_id": "M113",
+    "collection": "microbiome",
+    "G_path": "data/microbiome_public/M113/G.edgelist",
+    "T_path": "data/microbiome_public/M113/T.edgelist"
+  },
+  {
+    "graph_id": "M114",
+    "collection": "microbiome",
+    "G_path": "data/microbiome_public/M114/G.edgelist",
+    "T_path": "data/microbiome_public/M114/T.edgelist"
+  },
+  {
+    "graph_id": "M115",
+    "collection": "microbiome",
+    "G_path": "data/microbiome_public/M115/G.edgelist",
+    "T_path": "data/microbiome_public/M115/T.edgelist"
+  },
+  {
+    "graph_id": "M116",
+    "collection": "microbiome",
+    "G_path": "data/microbiome_public/M116/G.edgelist",
+    "T_path": "data/microbiome_public/M116/T.edgelist"
+  },
+  {
+    "graph_id": "M117",
+    "collection": "microbiome",
+    "G_path": "data/microbiome_public/M117/G.edgelist",
+    "T_path": "data/microbiome_public/M117/T.edgelist"
+  },
+  {
+    "graph_id": "M118",
+    "collection": "microbiome",
+    "G_path": "data/microbiome_public/M118/G.edgelist",
+    "T_path": "data/microbiome_public/M118/T.edgelist"
+  },
+  {
+    "graph_id": "M119",
+    "collection": "microbiome",
+    "G_path": "data/microbiome_public/M119/G.edgelist",
+    "T_path": "data/microbiome_public/M119/T.edgelist"
+  },
+  {
+    "graph_id": "M120",
+    "collection": "microbiome",
+    "G_path": "data/microbiome_public/M120/G.edgelist",
+    "T_path": "data/microbiome_public/M120/T.edgelist"
+  },
+  {
+    "graph_id": "M121",
+    "collection": "microbiome",
+    "G_path": "data/microbiome_public/M121/G.edgelist",
+    "T_path": "data/microbiome_public/M121/T.edgelist"
+  },
+  {
+    "graph_id": "M122",
+    "collection": "microbiome",
+    "G_path": "data/microbiome_public/M122/G.edgelist",
+    "T_path": "data/microbiome_public/M122/T.edgelist"
+  },
+  {
+    "graph_id": "M123",
+    "collection": "microbiome",
+    "G_path": "data/microbiome_public/M123/G.edgelist",
+    "T_path": "data/microbiome_public/M123/T.edgelist"
+  },
+  {
+    "graph_id": "M124",
+    "collection": "microbiome",
+    "G_path": "data/microbiome_public/M124/G.edgelist",
+    "T_path": "data/microbiome_public/M124/T.edgelist"
+  },
+  {
+    "graph_id": "M125",
+    "collection": "microbiome",
+    "G_path": "data/microbiome_public/M125/G.edgelist",
+    "T_path": "data/microbiome_public/M125/T.edgelist"
+  },
+  {
+    "graph_id": "M126",
+    "collection": "microbiome",
+    "G_path": "data/microbiome_public/M126/G.edgelist",
+    "T_path": "data/microbiome_public/M126/T.edgelist"
+  },
+  {
+    "graph_id": "M127",
+    "collection": "microbiome",
+    "G_path": "data/microbiome_public/M127/G.edgelist",
+    "T_path": "data/microbiome_public/M127/T.edgelist"
+  },
+  {
+    "graph_id": "M128",
+    "collection": "microbiome",
+    "G_path": "data/microbiome_public/M128/G.edgelist",
+    "T_path": "data/microbiome_public/M128/T.edgelist"
+  },
+  {
+    "graph_id": "M129",
+    "collection": "microbiome",
+    "G_path": "data/microbiome_public/M129/G.edgelist",
+    "T_path": "data/microbiome_public/M129/T.edgelist"
+  },
+  {
+    "graph_id": "M131",
+    "collection": "microbiome",
+    "G_path": "data/microbiome_public/M131/G.edgelist",
+    "T_path": "data/microbiome_public/M131/T.edgelist"
+  },
+  {
+    "graph_id": "M132",
+    "collection": "microbiome",
+    "G_path": "data/microbiome_public/M132/G.edgelist",
+    "T_path": "data/microbiome_public/M132/T.edgelist"
+  },
+  {
+    "graph_id": "M133",
+    "collection": "microbiome",
+    "G_path": "data/microbiome_public/M133/G.edgelist",
+    "T_path": "data/microbiome_public/M133/T.edgelist"
+  },
+  {
+    "graph_id": "M134",
+    "collection": "microbiome",
+    "G_path": "data/microbiome_public/M134/G.edgelist",
+    "T_path": "data/microbiome_public/M134/T.edgelist"
+  },
+  {
+    "graph_id": "M135",
+    "collection": "microbiome",
+    "G_path": "data/microbiome_public/M135/G.edgelist",
+    "T_path": "data/microbiome_public/M135/T.edgelist"
+  },
+  {
+    "graph_id": "M136",
+    "collection": "microbiome",
+    "G_path": "data/microbiome_public/M136/G.edgelist",
+    "T_path": "data/microbiome_public/M136/T.edgelist"
+  },
+  {
+    "graph_id": "M138",
+    "collection": "microbiome",
+    "G_path": "data/microbiome_public/M138/G.edgelist",
+    "T_path": "data/microbiome_public/M138/T.edgelist"
+  },
+  {
+    "graph_id": "M141",
+    "collection": "microbiome",
+    "G_path": "data/microbiome_public/M141/G.edgelist",
+    "T_path": "data/microbiome_public/M141/T.edgelist"
+  },
+  {
+    "graph_id": "M142",
+    "collection": "microbiome",
+    "G_path": "data/microbiome_public/M142/G.edgelist",
+    "T_path": "data/microbiome_public/M142/T.edgelist"
+  },
+  {
+    "graph_id": "M143",
+    "collection": "microbiome",
+    "G_path": "data/microbiome_public/M143/G.edgelist",
+    "T_path": "data/microbiome_public/M143/T.edgelist"
+  },
+  {
+    "graph_id": "M144",
+    "collection": "microbiome",
+    "G_path": "data/microbiome_public/M144/G.edgelist",
+    "T_path": "data/microbiome_public/M144/T.edgelist"
+  },
+  {
+    "graph_id": "M145",
+    "collection": "microbiome",
+    "G_path": "data/microbiome_public/M145/G.edgelist",
+    "T_path": "data/microbiome_public/M145/T.edgelist"
+  },
+  {
+    "graph_id": "M146",
+    "collection": "microbiome",
+    "G_path": "data/microbiome_public/M146/G.edgelist",
+    "T_path": "data/microbiome_public/M146/T.edgelist"
+  },
+  {
+    "graph_id": "M148",
+    "collection": "microbiome",
+    "G_path": "data/microbiome_public/M148/G.edgelist",
+    "T_path": "data/microbiome_public/M148/T.edgelist"
+  },
+  {
+    "graph_id": "M151",
+    "collection": "microbiome",
+    "G_path": "data/microbiome_public/M151/G.edgelist",
+    "T_path": "data/microbiome_public/M151/T.edgelist"
+  },
+  {
+    "graph_id": "M152",
+    "collection": "microbiome",
+    "G_path": "data/microbiome_public/M152/G.edgelist",
+    "T_path": "data/microbiome_public/M152/T.edgelist"
+  },
+  {
+    "graph_id": "M153",
+    "collection": "microbiome",
+    "G_path": "data/microbiome_public/M153/G.edgelist",
+    "T_path": "data/microbiome_public/M153/T.edgelist"
+  },
+  {
+    "graph_id": "M154",
+    "collection": "microbiome",
+    "G_path": "data/microbiome_public/M154/G.edgelist",
+    "T_path": "data/microbiome_public/M154/T.edgelist"
+  },
+  {
+    "graph_id": "M155",
+    "collection": "microbiome",
+    "G_path": "data/microbiome_public/M155/G.edgelist",
+    "T_path": "data/microbiome_public/M155/T.edgelist"
+  },
+  {
+    "graph_id": "M156",
+    "collection": "microbiome",
+    "G_path": "data/microbiome_public/M156/G.edgelist",
+    "T_path": "data/microbiome_public/M156/T.edgelist"
+  },
+  {
+    "graph_id": "M157",
+    "collection": "microbiome",
+    "G_path": "data/microbiome_public/M157/G.edgelist",
+    "T_path": "data/microbiome_public/M157/T.edgelist"
+  },
+  {
+    "graph_id": "M158",
+    "collection": "microbiome",
+    "G_path": "data/microbiome_public/M158/G.edgelist",
+    "T_path": "data/microbiome_public/M158/T.edgelist"
+  },
+  {
+    "graph_id": "M159",
+    "collection": "microbiome",
+    "G_path": "data/microbiome_public/M159/G.edgelist",
+    "T_path": "data/microbiome_public/M159/T.edgelist"
+  },
+  {
+    "graph_id": "M160",
+    "collection": "microbiome",
+    "G_path": "data/microbiome_public/M160/G.edgelist",
+    "T_path": "data/microbiome_public/M160/T.edgelist"
+  },
+  {
+    "graph_id": "M161",
+    "collection": "microbiome",
+    "G_path": "data/microbiome_public/M161/G.edgelist",
+    "T_path": "data/microbiome_public/M161/T.edgelist"
+  },
+  {
+    "graph_id": "M162",
+    "collection": "microbiome",
+    "G_path": "data/microbiome_public/M162/G.edgelist",
+    "T_path": "data/microbiome_public/M162/T.edgelist"
+  },
+  {
+    "graph_id": "M163",
+    "collection": "microbiome",
+    "G_path": "data/microbiome_public/M163/G.edgelist",
+    "T_path": "data/microbiome_public/M163/T.edgelist"
+  },
+  {
+    "graph_id": "M164",
+    "collection": "microbiome",
+    "G_path": "data/microbiome_public/M164/G.edgelist",
+    "T_path": "data/microbiome_public/M164/T.edgelist"
+  },
+  {
+    "graph_id": "M166",
+    "collection": "microbiome",
+    "G_path": "data/microbiome_public/M166/G.edgelist",
+    "T_path": "data/microbiome_public/M166/T.edgelist"
+  },
+  {
+    "graph_id": "M167",
+    "collection": "microbiome",
+    "G_path": "data/microbiome_public/M167/G.edgelist",
+    "T_path": "data/microbiome_public/M167/T.edgelist"
+  },
+  {
+    "graph_id": "M168",
+    "collection": "microbiome",
+    "G_path": "data/microbiome_public/M168/G.edgelist",
+    "T_path": "data/microbiome_public/M168/T.edgelist"
+  },
+  {
+    "graph_id": "M169",
+    "collection": "microbiome",
+    "G_path": "data/microbiome_public/M169/G.edgelist",
+    "T_path": "data/microbiome_public/M169/T.edgelist"
+  },
+  {
+    "graph_id": "M170",
+    "collection": "microbiome",
+    "G_path": "data/microbiome_public/M170/G.edgelist",
+    "T_path": "data/microbiome_public/M170/T.edgelist"
+  },
+  {
+    "graph_id": "M171",
+    "collection": "microbiome",
+    "G_path": "data/microbiome_public/M171/G.edgelist",
+    "T_path": "data/microbiome_public/M171/T.edgelist"
+  },
+  {
+    "graph_id": "M172",
+    "collection": "microbiome",
+    "G_path": "data/microbiome_public/M172/G.edgelist",
+    "T_path": "data/microbiome_public/M172/T.edgelist"
+  },
+  {
+    "graph_id": "M173",
+    "collection": "microbiome",
+    "G_path": "data/microbiome_public/M173/G.edgelist",
+    "T_path": "data/microbiome_public/M173/T.edgelist"
+  },
+  {
+    "graph_id": "M174",
+    "collection": "microbiome",
+    "G_path": "data/microbiome_public/M174/G.edgelist",
+    "T_path": "data/microbiome_public/M174/T.edgelist"
+  },
+  {
+    "graph_id": "M175",
+    "collection": "microbiome",
+    "G_path": "data/microbiome_public/M175/G.edgelist",
+    "T_path": "data/microbiome_public/M175/T.edgelist"
+  },
+  {
+    "graph_id": "M176",
+    "collection": "microbiome",
+    "G_path": "data/microbiome_public/M176/G.edgelist",
+    "T_path": "data/microbiome_public/M176/T.edgelist"
+  },
+  {
+    "graph_id": "M177",
+    "collection": "microbiome",
+    "G_path": "data/microbiome_public/M177/G.edgelist",
+    "T_path": "data/microbiome_public/M177/T.edgelist"
+  },
+  {
+    "graph_id": "M179",
+    "collection": "microbiome",
+    "G_path": "data/microbiome_public/M179/G.edgelist",
+    "T_path": "data/microbiome_public/M179/T.edgelist"
+  },
+  {
+    "graph_id": "M180",
+    "collection": "microbiome",
+    "G_path": "data/microbiome_public/M180/G.edgelist",
+    "T_path": "data/microbiome_public/M180/T.edgelist"
+  },
+  {
+    "graph_id": "M182",
+    "collection": "microbiome",
+    "G_path": "data/microbiome_public/M182/G.edgelist",
+    "T_path": "data/microbiome_public/M182/T.edgelist"
+  }
+]

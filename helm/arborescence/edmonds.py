@@ -327,7 +327,7 @@ def process_graph(
                 base_result["error"] = (
                     f"Entity graph is undirected (type={type(G).__name__}). "
                     "Edmonds' directed-only strategy requires a DiGraph. "
-                    "Pass --directed-mode for undirected datasets (microbiome, memetracker)."
+                    "Pass --directed-mode for undirected datasets (microbiome)."
                 )
                 return base_result
 
@@ -499,7 +499,7 @@ def _parse_args():
         default=False,
         help="treat undirected graphs as bidirected: the score file holds both (u,v) and (v,u) "
         "for every edge and the arborescence picks the orientation (use together with the "
-        "same flag at scoring time; microbiome and memetracker)",
+        "same flag at scoring time; microbiome)",
     )
     p.add_argument(
         "--solver",

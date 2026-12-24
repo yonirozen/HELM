@@ -13,9 +13,10 @@ applied to new graphs of the same kind with no labels (zero-shot).
 graph  ->  graphfx features  ->  XGBoost (or GNN) edge scores  ->  arborescence on log-odds weights  ->  tree + root
 ```
 
-The repository contains the code, 60 graphs with ground-truth hierarchies (Wikipedia categories,
-microbiome co-occurrence networks, MemeTracker cascades), and the scripts to build the
-environments and run everything with one command.
+The repository contains the code, graphs with ground-truth hierarchies from three families (111
+Wikipedia category graphs, 182 microbiome co-occurrence networks and 273 Forsage referral graphs),
+and the scripts to build the environments and run everything with one command. The main results of
+the paper use 20 graphs per family, 10 for training and 10 for testing.
 
 ## Requirements
 
@@ -56,15 +57,36 @@ scripts/run_helm.sh --dataset microbiome --output-dir runs/microbiome
 
 This computes the features for the 20 microbiome graphs, trains on the 10 training graphs
 (few-shot), scores the 10 test graphs with that model (zero-shot), builds the trees and prints
-the metrics. It takes under a minute. With GPU features the means over the graphs are:
+the metrics. It takes about two minutes on an A100. In the reference run (GPU features) the means over
+the graphs are:
 
 | | directed recall | undirected recall | root accuracy | root distance |
 |---|---|---|---|---|
-| train graphs (few-shot) | 0.898 | 0.932 | 1.0 | 0.0 |
-| test graphs (zero-shot) | 0.879 | 0.928 | 0.9 | 0.4 |
+| train graphs (few-shot) | 0.460 | 0.535 | 0.5 | 2.1 |
+| test graphs (zero-shot) | 0.438 | 0.518 | 0.6 | 2.1 |
 
-`--dataset` accepts `wiki`, `microbiome` and `memetracker`. It trains on `manifests/<name>_train.json`
-and applies the model to `manifests/<name>_test.json`.
+`--dataset` accepts `wiki`, `microbiome` and `forsage`. It trains on `manifests/<name>_train.json`
+and applies the model to `manifests/<name>_test.json`; for `microbiome` these are the
+`microbiome_with_added_edges` manifests. The zero-shot means of the three families are:
+
+| | directed recall | undirected recall | root accuracy | root distance |
+|---|---|---|---|---|
+| `wiki` | 0.894 | 0.894 | 0.8 | 0.2 |
+| `microbiome` | 0.438 | 0.518 | 0.6 | 2.1 |
+| `forsage` | 0.589 | 0.589 | 1.0 | 0.0 |
+
+**Added edges in the microbiome graphs.** HELM can only return edges of the graph. In `microbiome`
+the hierarchy edges that were missing from the co-occurrence graph were therefore added to it, about
+40% of the hierarchy in the test graphs. The graphs without them are in `data/microbiome_public`;
+there the zero-shot recall is 0.188 directed and 0.320 undirected, where at most 0.600 is possible:
+
+```bash
+scripts/run_helm.sh --train manifests/microbiome_public_train.json \
+    --apply manifests/microbiome_public_test.json \
+    --hyperparams configs/xgb_microbiome_public.json --output-dir runs/microbiome_public
+```
+
+`data/README.md` describes the graphs and the larger training sets.
 
 ## Reading the results
 
@@ -108,9 +130,9 @@ The vertex IDs must be integers, the graph connected and without self-loops, and
 rooted tree over vertices of the graph; otherwise `convert` says what is wrong and writes nothing.
 
 - **No ground truth, apply a model trained on a bundled family.** Give the graph the family it
-  resembles as its collection (`--collection microbiome`, `wiki` or `memetracker`) and
+  resembles as its collection (`--collection microbiome`, `wiki` or `forsage`) and
   ```bash
-  scripts/run_helm.sh --train manifests/microbiome_train.json --apply mine.json --output-dir runs/mine
+  scripts/run_helm.sh --train manifests/microbiome_with_added_edges_train.json --apply mine.json --output-dir runs/mine
   ```
   The tree is in `runs/mine/microbiome/mygraph/edmonds/arborescence.edgelist`. Results are only as
   good as the resemblance to the training family.
@@ -143,13 +165,16 @@ reproduce/check.sh microbiome        # runs the dataset and compares with the st
 
 `reproduce/expected/` holds the per-graph metrics of the reference runs for the three families.
 
-- **XGBoost.** A GPU run with motifs reproduces the reference results exactly.
+- **XGBoost.** Training, scoring and the trees are deterministic: the same feature files
+  (`--features-dir`) give exactly the reference results. The features themselves are not: on a GPU
+  betweenness differs between runs in the last digits (about 1e-7), and on `wiki` hierarchy energy by up
+  to 5%, which can change a few splits and edges. In our repeated GPU runs the `forsage` results were
+  identical, and mean recall moved by up to 0.01 on `microbiome` and `wiki`, with one more or one fewer
+  correct root on `wiki`. `check.sh` then reports "differs"; compare the means it prints.
 - **CPU and GPU features differ.** `louvain` and `leiden` are computed by different implementations
   (NetworkX on the CPU, cuGraph on the GPU) and give different communities on larger graphs. A
-  CPU run therefore gives slightly different metrics (on microbiome about 0.01 lower in directed
-  recall, on wiki about 0.002). Train and apply on features from the same backend; `features/backend.json` records which one produced them,
-  and `helm run` warns about mixtures. Use a looser tolerance when checking on a CPU:
-  `reproduce/check.sh microbiome --gpu off --tol 0.08`.
+  CPU run therefore gives slightly different metrics (on wiki about 0.002 in directed recall). Train and apply on features from the same backend; `features/backend.json` records which one produced them,
+  and `helm run` warns about mixtures.
 - **`--skip-motifs`** changes the feature set, so the results differ from runs with motifs.
 - **GNN.** On a GPU, training is not repeatable even with a fixed seed (the scatter operations
   accumulate in varying order), and with the small training sets the result varies by about
@@ -162,7 +187,7 @@ reproduce/check.sh microbiome        # runs the dataset and compares with the st
 helm/            the package: cli, io, scoring/ (xgb, gnn), arborescence/
 graphfx/         feature computation (own environment); docs/FEATURES.md lists the features
 scripts/         setup.sh, run_helm.sh
-manifests/       the train / test lists of the 60 graphs
+manifests/       the train / test lists of each family, and larger training sets
 configs/         tuned hyperparameters per family
 data/            the graphs (data/README.md)
 reproduce/       reference results and the comparison script

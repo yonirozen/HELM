@@ -1,0 +1,15 @@
+{
+  "objective": "binary:logistic",
+  "eval_metric": "auc",
+  "tree_method": "hist",
+  "random_state": 42,
+  "early_stopping_rounds": 50,
+  "learning_rate": 0.06679074705870397,
+  "max_depth": 8,
+  "subsample": 0.9214525442142841,
+  "colsample_bytree": 0.8161578535393772,
+  "lambda": 0.15719206114754475,
+  "alpha": 0.4111153887964483,
+  "n_estimators": 415,
+  "scale_pos_weight": 3.9960474308300395
+}

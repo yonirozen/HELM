@@ -1,17 +1,17 @@
 #!/usr/bin/env bash
 # Run one dataset and compare the per-graph metrics with the stored reference results.
 #
-#   reproduce/check.sh {wiki|microbiome|memetracker} [--tol X] [run_helm.sh options]
+#   reproduce/check.sh {wiki|microbiome|forsage} [--tol X] [run_helm.sh options]
 #
 # The output goes to runs/check_<dataset> (add --output-dir to change it). The reference was produced
-# with GPU features including motifs, so a GPU run with motifs should match it exactly (tolerance
-# 1e-9, the default). On a CPU the Louvain and Leiden features come from different implementations
-# and the metrics move slightly (README, "Reproducibility"); use a looser --tol, for example 0.08.
+# with GPU features including motifs. The match is exact (tolerance 1e-9, the default) when the features
+# are identical; rounding differences between GPU runs, and more so CPU features, move the metrics
+# slightly (README, "Reproducibility"). Compare the printed means, or set a looser --tol.
 set -euo pipefail
 
 ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 if [ $# -lt 1 ]; then
-  echo "usage: reproduce/check.sh {wiki|microbiome|memetracker} [--tol X] [run_helm.sh options]" >&2
+  echo "usage: reproduce/check.sh {wiki|microbiome|forsage} [--tol X] [run_helm.sh options]" >&2
   exit 2
 fi
 D="$1"

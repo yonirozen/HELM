@@ -1,13 +1,13 @@
 #!/usr/bin/env bash
 # Run the HELM pipeline: features -> train -> score -> arborescence -> metrics.
 #
-#   scripts/run_helm.sh --dataset {wiki|microbiome|memetracker} --output-dir DIR [options]
+#   scripts/run_helm.sh --dataset {wiki|microbiome|forsage} --output-dir DIR [options]
 #   scripts/run_helm.sh --train TRAIN.json [--apply APPLY.json] --output-dir DIR [options]
 #   scripts/run_helm.sh convert ...      # edge-list CSVs -> HELM graph files and a manifest
 #   scripts/run_helm.sh summary FILE     # metrics table of a finished run
 #
 # --dataset trains on manifests/<dataset>_train.json and applies the model to
-# manifests/<dataset>_test.json. Every other option is passed to `helm run`;
+# manifests/<dataset>_test.json (microbiome: manifests/microbiome_with_added_edges_*.json). Every other option is passed to `helm run`;
 # `scripts/run_helm.sh --help` lists them. Run scripts/setup.sh first.
 set -euo pipefail
 
@@ -29,8 +29,12 @@ ARGS=()
 while [ $# -gt 0 ]; do
   case "$1" in
     --dataset)
-      D="${2:?--dataset needs wiki, microbiome or memetracker}"
-      case "$D" in wiki|microbiome|memetracker) ;; *) echo "unknown dataset: $D" >&2; exit 2 ;; esac
+      D="${2:?--dataset needs wiki, microbiome or forsage}"
+      case "$D" in
+        wiki|forsage) ;;
+        microbiome) D=microbiome_with_added_edges ;;  # the version used in the paper, see data/README.md
+        *) echo "unknown dataset: $D" >&2; exit 2 ;;
+      esac
       ARGS+=(--train "$ROOT/manifests/${D}_train.json" --apply "$ROOT/manifests/${D}_test.json")
       shift 2 ;;
     *) ARGS+=("$1"); shift ;;

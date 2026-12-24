@@ -864,7 +864,7 @@ def parse_args():
     parser.add_argument("--seed", type=int, default=42)
     parser.add_argument(
         "--directed-mode", dest="directed_mode", action="store_true", default=False,
-        help="Bidirect undirected graphs (microbiome, memetracker), as in xgb.py",
+        help="Bidirect undirected graphs (microbiome), as in xgb.py",
     )
     return parser.parse_args()
 

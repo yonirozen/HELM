@@ -153,8 +153,14 @@ else
       say "GPU build: nvcc at $NV_PREFIX, architecture sm_$CC"
       # Upstream hardcodes an old architecture (sm_35, rejected by current nvcc) in two places.
       sed -i "s/-arch=sm_[0-9]*/-arch=sm_${CC}/g; s#^NV_PREFIX *=.*#NV_PREFIX = ${NV_PREFIX}#" "$SRC/Makefile-gpu"
+      # Build with -O3: upstream compiles without optimization, which makes motif counting much slower.
+      sed -i "s#^CFLAGS *=.*#CFLAGS = -fPIC -c -std=c++11 -O3#" "$SRC/Makefile-gpu"
+      grep -q '^CFLAGS = .*-O3' "$SRC/Makefile-gpu" || die "could not set CFLAGS in $SRC/Makefile-gpu"
       MAKEFILE=Makefile-gpu
     else
+      # Build with -O3: upstream compiles without optimization, which makes motif counting much slower.
+      sed -i "s#^CFLAGS *=.*#CFLAGS = -fPIC -c -Wno-deprecated-declarations -std=c++11 -O3#" "$SRC/Makefile-conda"
+      grep -q '^CFLAGS = .*-O3' "$SRC/Makefile-conda" || die "could not set CFLAGS in $SRC/Makefile-conda"
       MAKEFILE=Makefile-conda
     fi
     say "compiling graph-measures with $MAKEFILE (a few minutes; log: $ROOT/.motif-build.log)"
@@ -180,7 +186,8 @@ from graphMeasures import FeatureCalculator" 2>&1
   }
   if ! OUT="$(import_check)"; then
     if grep -q -E "GLIBCXX|undefined symbol" <<<"$OUT"; then
-      SYS_LIB="$(ldconfig -p 2>/dev/null | awk '/libstdc\+\+\.so\.6 /{print $NF; exit}')"
+      # awk reads all of its input: exiting early would kill ldconfig with SIGPIPE, which pipefail turns into a failure
+      SYS_LIB="$(ldconfig -p 2>/dev/null | awk '/libstdc\+\+\.so\.6 / && !f {f = $NF} END {print f}')"
       [ -n "$SYS_LIB" ] || SYS_LIB="$(ls /usr/lib64/libstdc++.so.6 /usr/lib/x86_64-linux-gnu/libstdc++.so.6 2>/dev/null | head -1)"
       [ -n "$SYS_LIB" ] || die "the compiled extension does not load and no system libstdc++ was found: $OUT"
       ln -sf "$(readlink -f "$SYS_LIB")" "$MENV/lib/libstdc++.so.6"
@@ -200,16 +207,16 @@ import pandas as pd
 sys.path.insert(0, os.environ["ROOT"])
 import graphfx
 from helm.io import load_graph
-G = load_graph(os.path.join(os.environ["ROOT"], "data/microbiome/C0001/G.edgelist"))
+G = load_graph(os.path.join(os.environ["ROOT"], "data/microbiome_with_added_edges/M030/G.edgelist"))
 got = graphfx.compute_node_features(G, features=["motif3", "motif4"], gpu=os.environ["USE_GPU"] == "1")
-want = pd.read_csv(os.path.join(os.environ["ROOT"], "reproduce/expected/microbiome_C0001_motifs.csv"))
+want = pd.read_csv(os.path.join(os.environ["ROOT"], "reproduce/expected/microbiome_M030_motifs.csv"))
 m = want.merge(got, on="node", suffixes=("_want", "_got"))
 bad = [c for c in want.columns if c != "node" and not (m[c + "_want"] == m[c + "_got"]).all()]
 assert len(m) == len(want) == len(got), "vertex sets differ"
 sys.exit(1 if bad else 0)
 PY
   then
-    DONE+=("motif check passed (microbiome C0001 motif3/motif4 equal the stored counts)")
+    DONE+=("motif check passed (microbiome M030 motif3/motif4 equal the stored counts)")
   else
     CHECK_FAILED=1
     say "WARNING: the motif check FAILED: the motif counts differ from the stored values"

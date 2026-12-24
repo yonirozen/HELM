@@ -35,9 +35,6 @@ terms of its sources, which are not the GPL.
 
 - **Wikipedia**: article and category titles and link structure. Wikipedia text is available under
   CC BY-SA 4.0 and the GFDL; the bundled files contain no article text, only vertex IDs and links.
-- **MemeTracker**: J. Leskovec, L. Backstrom and J. Kleinberg, "Meme-tracking and the Dynamics of the
-  News Cycle", KDD 2009, via the [SNAP](https://snap.stanford.edu/data/memetracker9.html) data
-  page. SNAP states no license for it and asks for citation of the paper.
-- **Microbiome**: co-occurrence networks of the studies analysed in O. Shtossel et al., "Shifting
-  from Abundance and Centrality-Fluctuating Microbes are Key Drivers of Long Lasting Microbiome
-  Manipulation" (2025).
+- **Microbiome**: derived from curatedMetagenomicData 3.14, E. Pasolli et al., "Accessible, curated
+  metagenomic data through ExperimentHub", Nature Methods 14, 1023-1024 (2017).
+- **Forsage**: public Ethereum event logs of the Forsage contract, via Etherscan / Blockscout.
